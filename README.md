@@ -1,7 +1,5 @@
 # Sunday-Obikoya
 
-Sunday A. Obikoya
-
 Cloud Data Engineer | AWS | PySpark | ETL | Data Pipelines
 
 I build scalable cloud-native data pipelines using AWS, PySpark, and modern data engineering architecture. My work focuses on designing end-to-end ETL workflows, batch processing systems, and serverless analytics platforms.
